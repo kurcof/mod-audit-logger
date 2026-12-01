@@ -12,21 +12,26 @@ Utilidad modular en **Python** y **SQLite** diseñada para almacenar, filtrar y 
 
 1. Clona el repositorio y entra a la carpeta:
 
-git clone https://github.com/kurcof/mod-audit-logger.git
-cd mod-audit-logger
+   ```bash
+   git clone https://github.com/kurcof/mod-audit-logger.git
+   cd mod-audit-logger
+   ```
 
 2. Instalar dependencias
    
    ```bash
    pip install -r requirements.txt
+   ```
 
 3. Configura la ruta de la base de datos en un archivo `.env` (opcional):
 
    ```bash
    AUDIT_DB_PATH=audit_logs.db
+   ```
 
 4. Registra acciones o exporta reportes desde la terminal:
 
    ```bash
    python audit_logger.py add --mod 700069915536785519 --target 123456789012345678 --action TIMEOUT --reason "Spam en general"
    python audit_logger.py export --out reporte.csv --format csv
+   ```
