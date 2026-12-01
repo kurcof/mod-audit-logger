@@ -12,9 +12,8 @@ Utilidad modular en **Python** y **SQLite** diseñada para almacenar, filtrar y 
 
 1. Clona el repositorio y entra a la carpeta:
 
-   ```bash
-   git clone [https://github.com/kurcof/mod-audit-logger.git](https://github.com/kurcof/mod-audit-logger.git)
-   cd mod-audit-logger
+git clone https://github.com/kurcof/mod-audit-logger.git
+cd mod-audit-logger
 
 2. Instalar dependencias
    
